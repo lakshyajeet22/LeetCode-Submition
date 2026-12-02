@@ -14,20 +14,20 @@
  * }
  */
 class Solution {
-    void solve( TreeMap<Integer, List<Integer>> map, int l, TreeNode root){
+    void solve(Map<Integer, List<Integer>> map, int lvl, TreeNode root){
         if(root==null) return;
-        map.putIfAbsent(l, new ArrayList<>());
-        map.get(l).add(root.val);
-        solve(map, l+1, root.left);
-        solve(map, l+1, root.right);
+        map.putIfAbsent(lvl, new ArrayList<>());
+        map.get(lvl).add(root.val);
+        solve(map, lvl+1, root.left);
+        solve(map, lvl+1, root.right);
     }
     public List<List<Integer>> levelOrder(TreeNode root) {
-        List<List<Integer>> ans = new ArrayList<>();
-        TreeMap<Integer, List<Integer>> map = new TreeMap<>();
+        Map<Integer, List<Integer>> map= new HashMap<>();
         solve(map, 0, root);
+        List<List<Integer>> ans = new ArrayList<>();
         for(int i : map.keySet()){
             ans.add(map.get(i));
         }
         return ans;
-     }
+    }
 }
