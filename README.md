@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0566-reshape-the-matrix) |
 | [0692-top-k-frequent-words](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0704-binary-search) |
 | [0706-design-hashmap](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0706-design-hashmap) |
@@ -403,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0085-maximal-rectangle) |
+| [0566-reshape-the-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0566-reshape-the-matrix) |
 | [0733-flood-fill](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0733-flood-fill) |
 | [0832-flipping-an-image](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0867-transpose-matrix) |
@@ -413,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0258-add-digits) |
+| [0566-reshape-the-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0867-transpose-matrix) |
