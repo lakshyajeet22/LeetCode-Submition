@@ -22,7 +22,7 @@ class Solution {
         solve(map, lvl+1, root.right);
     }
     public List<List<Integer>> levelOrder(TreeNode root) {
-        Map<Integer, List<Integer>> map= new HashMap<>();
+        TreeMap<Integer, List<Integer>> map= new TreeMap<>();
         solve(map, 0, root);
         List<List<Integer>> ans = new ArrayList<>();
         for(int i : map.keySet()){
