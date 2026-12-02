@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2057-smallest-index-with-equal-value](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2057-smallest-index-with-equal-value) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2319-check-if-matrix-is-x-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3457-eat-pizzas](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/3457-eat-pizzas) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -413,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1380-lucky-numbers-in-a-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1572-matrix-diagonal-sum) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1582-special-positions-in-a-binary-matrix) |
+| [2319-check-if-matrix-is-x-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2319-check-if-matrix-is-x-matrix) |
 ## Simulation
 |  |
 | ------- |
