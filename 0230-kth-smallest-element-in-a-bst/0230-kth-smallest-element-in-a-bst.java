@@ -14,18 +14,19 @@
  * }
  */
 class Solution {
-    public void tre(TreeNode root,List<Integer> list ){
-        if(root==null) return;
-        tre(root.left, list);
-        list.add(root.val);
-        tre(root.right, list);
-       
-        
-
+    int count = 0, res=-1;
+    public void tre(TreeNode root,int k ){
+        if(root==null || res!=-1) return;
+        tre(root.left, k);
+        count++;
+        if(count==k){ 
+            res=root.val;
+            return;
+        }
+        tre(root.right, k);
     }
     public int kthSmallest(TreeNode root, int k) {
-        List<Integer> list = new ArrayList<>();
-        tre(root, list);
-        return list.get(k-1);
+        tre(root, k);
+        return res;
     }
 }
