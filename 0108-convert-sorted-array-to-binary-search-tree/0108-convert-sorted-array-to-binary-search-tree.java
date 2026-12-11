@@ -14,13 +14,15 @@
  * }
  */
 class Solution {
-    TreeNode build(int[] arr, int i, int j){
-        if(i>j) return null;
-        int mid = i+(j-i)/2;
-        TreeNode root = new TreeNode(arr[mid], build( arr,  i,  mid-1), build( arr,  mid+1,  j));
-        return root;
+    TreeNode fun(int[] nums, int s, int e){
+        if(s>e) return null;
+        int mid = s+(e-s)/2;
+            TreeNode root = new TreeNode(nums[mid]);
+            root.left=fun(nums, s, mid-1);
+            root.right = fun(nums, mid+1, e);
+            return root;
     }
     public TreeNode sortedArrayToBST(int[] nums) {
-        return build(nums, 0, nums.length-1);
+        return fun(nums, 0, nums.length-1);
     }
 }
