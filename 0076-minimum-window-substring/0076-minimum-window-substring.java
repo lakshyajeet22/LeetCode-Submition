@@ -1,36 +1,27 @@
 class Solution {
     public String minWindow(String s, String t) {
-        HashMap<Character, Integer> map = new HashMap<>();
-
-        int i=0, c=0; 
-        String ans="";
-        int minS=0, minL=Integer.MAX_VALUE;
-
-        for( i=0; i<t.length(); i++){
-            map.put(t.charAt(i), map.getOrDefault(t.charAt(i), 0)+1);
+        Map<Character, Integer> map = new HashMap<>();
+        for(char ch : t.toCharArray()){
+            map.put(ch, map.getOrDefault(ch, 0)+1);
         }
-        i=0;
-        for(int j=0; j<s.length(); j++){
-            if(map.containsKey(s.charAt(j))){
-                map.put(s.charAt(j), map.getOrDefault(s.charAt(j), 0)-1);
-                if(map.get(s.charAt(j))>=0) c++;
+        int count = 0, minL = Integer.MAX_VALUE;
+        int l=0, r=0, idx=-1;
+        while(r<s.length()){
+            map.put(s.charAt(r), map.getOrDefault(s.charAt(r), 0)-1);
+            if(map.get(s.charAt(r))>=0) count++;
+            while(count==t.length()){
+                if(r-l+1<minL){
+                    minL=r-l+1;
+                    idx=l;
+                }
+                map.put(s.charAt(l), map.get(s.charAt(l))+1);
+                if(map.get(s.charAt(l))>0) count--;
+                l++;
             }
-            while(c==t.length()){
-               if(j-i+1<minL){
-                    minL=j-i+1;
-                    minS=i;
-               }
-               if(map.containsKey(s.charAt(i))){
-                map.put(s.charAt(i), map.getOrDefault(s.charAt(i), 0)+1);
-                if(map.get(s.charAt(i))>0) c--;
-                
-               }
-               i++;
-            }
+            r++;
         }
-
-        if(minL==Integer.MAX_VALUE) return "";
-        return s.substring(minS, minS+minL);
+    
+        return idx==-1? "" :  s.substring(idx, minL+idx);
 
     }
 }
