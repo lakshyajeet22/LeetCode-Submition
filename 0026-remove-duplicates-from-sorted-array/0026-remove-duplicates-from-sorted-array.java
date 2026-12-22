@@ -1,18 +1,13 @@
 class Solution {
-    public int removeDuplicates(int[] arr) {
-        int[] temp = new int[arr.length];
-        int i=1, j=1;
-        temp[0]=arr[0];
-        while(i<arr.length){
-            if( arr[i]!=arr[i-1]){
-                    temp[j++]=arr[i];
-                
-            }
-            i++;
+    public int removeDuplicates(int[] nums) {
+        Set<Integer> set = new TreeSet<>();
+        for(int i : nums){
+            set.add(i);
         }
-        for(int k=0; k<temp.length; k++){
-            arr[k]=temp[k];
+        int i=0;
+        for(int n : set){
+            nums[i++]=n;
         }
-        return j;
+        return i;
     }
 }
