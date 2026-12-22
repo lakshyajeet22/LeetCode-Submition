@@ -1,13 +1,13 @@
 class Solution {
-    public int removeDuplicates(int[] nums) {
-        Set<Integer> set = new TreeSet<>();
-        for(int i : nums){
+    public int removeDuplicates(int[] arr) {
+        TreeSet<Integer> set = new TreeSet<>();
+        for(int i : arr){
             set.add(i);
         }
-        int i=0;
+        int i = 0;
         for(int n : set){
-            nums[i++]=n;
+            arr[i++]=n;
         }
-        return i;
+        return set.size();
     }
 }
