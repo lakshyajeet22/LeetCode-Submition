@@ -5,7 +5,7 @@ class Solution {
             if(num1>=num2){
                 num1=num1-num2;
             }
-            else if(num2>num1){
+            else{
                 num2=num2-num1;
             }
             temp++;
