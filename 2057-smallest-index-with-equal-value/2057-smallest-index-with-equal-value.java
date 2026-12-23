@@ -1,7 +1,8 @@
 class Solution {
     public int smallestEqual(int[] nums) {
-        for(int i=0; i<nums.length; i++){
-            if(i%10==nums[i]) return i;
+        int j=0;
+        for(int i : nums){
+            if(i==j++%10) return j-1;
         }
         return -1;
     }
