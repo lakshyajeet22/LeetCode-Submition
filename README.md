@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1748-sum-of-unique-elements](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1748-sum-of-unique-elements) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2404-most-frequent-even-element](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2404-most-frequent-even-element) |
 | [2418-sort-the-people](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2418-sort-the-people) |
 | [3731-find-missing-elements](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/3731-find-missing-elements) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1898-maximum-number-of-removable-characters](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1898-maximum-number-of-removable-characters) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2057-smallest-index-with-equal-value) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2319-check-if-matrix-is-x-matrix) |
@@ -442,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1572-matrix-diagonal-sum) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1672-richest-customer-wealth](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1672-richest-customer-wealth) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2643-row-with-maximum-ones](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2643-row-with-maximum-ones) |
 ## Simulation
