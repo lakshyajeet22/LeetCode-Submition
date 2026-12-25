@@ -5,6 +5,6 @@ class Solution {
             q.offer(i);
             if(q.size()>k) q.poll();
         }
-        return q.poll();
+        return q.peek();
     }
 }
