@@ -1,31 +1,30 @@
-class Pair {
-    int x, y;
-    Pair(int x, int y){
-        this.x=x;
-        this.y=y;
+class Pair implements Comparable<Pair>{
+    int key;
+    int val;
+    Pair(int key, int val){
+        this.key=key;
+        this.val=val;
     }
-    int getDis(){
-        return (x*x)+(y*y);
+    public int compareTo(Pair that){
+        return this.val-that.val;
     }
-    
-
 }
 class Solution {
-    
-    public int[][] kClosest(int[][] points, int k) {
-        PriorityQueue<Pair> pq = new PriorityQueue<>((a, b) -> b.getDis() - a.getDis());
-        for(int[] arr : points){
-            pq.offer(new Pair(arr[0], arr[1]));
+    public int[][] kClosest(int[][] arr, int k) {
+        HashMap<Integer, Integer> map = new HashMap<>();
+        PriorityQueue<Pair> pq = new PriorityQueue<>(Collections.reverseOrder());
+        for(int i=0; i<arr.length; i++){
+            map.put(i, arr[i][0]*arr[i][0] + arr[i][1]* arr[i][1]);
+
+        }
+        for(int i : map.keySet()){
+            pq.offer(new Pair(i, map.get(i)));
             if(pq.size()>k) pq.poll();
-            }
-        
+        }
         int[][] ans = new int[pq.size()][2];
         int i=0;
         while(!pq.isEmpty()){
-            Pair obj = pq.poll();
-            ans[i][0]=obj.x;
-            ans[i][1]=obj.y;
-            i++;
+            ans[i++]=arr[pq.poll().key];
         }
         return ans;
     }
