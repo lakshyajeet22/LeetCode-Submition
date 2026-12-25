@@ -9,39 +9,35 @@
  * }
  */
  class Pair implements Comparable<Pair>{
-    int val;
+    int key;
     ListNode root;
-    Pair(int val, ListNode root){
-        this.val=val;
+    Pair(int key, ListNode root){
+        this.key=key;
         this.root=root;
     }
     public int compareTo(Pair that){
-        return this.val-that.val;
+        return this.key - that.key;
     }
  }
 class Solution {
-    public ListNode mergeKLists(ListNode[] l) {
-        PriorityQueue<Pair> pq = new PriorityQueue<>();
-        for(ListNode i : l){
-            if(i==null) continue;
-            pq.offer(new Pair(i.val,i));
-        }
-        ListNode dum = new ListNode(-1);
-        ListNode temp = dum;
-        while(pq.size()!=0){
-            Pair obj = pq.poll();
-           if(obj.root==null){
-                pq.poll();
-           }else{
-                temp.next = obj.root;
-                temp = temp.next;
-                if(temp.next!=null){
-                    pq.offer(new Pair(temp.next.val, temp.next));
-                }
+    public ListNode mergeKLists(ListNode[] lists) {
+        if(lists==null || lists.length==0) return null;
+        
+        PriorityQueue<Pair> q = new PriorityQueue<>();
+        for(ListNode l : lists){
+           if(l!=null){
+             q.offer(new Pair(l.val, l));
            }
-
-            
         }
-        return dum.next;
+        ListNode dummy = new ListNode(-1);
+        ListNode temp = dummy;
+        while(!q.isEmpty()){
+            ListNode node = q.poll().root;
+            temp.next=node;
+            temp=temp.next;
+            node = node.next;
+            if(node!=null) q.offer(new Pair(node.val, node));
+        }
+        return dummy.next;
     }
 }
