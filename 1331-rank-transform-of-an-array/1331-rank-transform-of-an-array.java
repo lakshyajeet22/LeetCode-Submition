@@ -16,7 +16,7 @@ class Solution {
         for(int i=0; i<arr.length; i++){
             pq.offer(new Pair(arr[i], i));
         }
-        int rank = 0, pr =0;
+        int rank = 0, pr = 0;
         while(!pq.isEmpty()){
             Pair p  = pq.poll();
             if(rank==0 || pr!=p.val ){
