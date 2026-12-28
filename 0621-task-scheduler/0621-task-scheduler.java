@@ -13,24 +13,20 @@ class Solution {
         Queue<Pair> q = new LinkedList<>();
         while (!pq.isEmpty() || !q.isEmpty()) {
             time++;
-
             if (!pq.isEmpty()) {
                 int a = pq.poll();
                 if (a - 1 > 0)
                     q.offer(new Pair(a - 1, time + n));
             }
-
             if (q.peek() != null && q.peek().t <= time)
                 pq.offer(q.poll().key);
         }
         return time;
     }
 }
-
 class Pair {
     int key;
     int t;
-
     Pair(int key, int t) {
         this.key = key;
         this.t = t;
