@@ -239,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2057-smallest-index-with-equal-value](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2057-smallest-index-with-equal-value) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+| [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2352-equal-row-and-column-pairs](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2352-equal-row-and-column-pairs) |
