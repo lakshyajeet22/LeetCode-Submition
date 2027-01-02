@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1684-count-the-number-of-consistent-strings](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1748-sum-of-unique-elements](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1748-sum-of-unique-elements) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
+| [2325-decode-the-message](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2325-decode-the-message) |
 | [2352-equal-row-and-column-pairs](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2352-equal-row-and-column-pairs) |
 | [2404-most-frequent-even-element](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2404-most-frequent-even-element) |
 | [2418-sort-the-people](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2418-sort-the-people) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1684-count-the-number-of-consistent-strings](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1898-maximum-number-of-removable-characters](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1898-maximum-number-of-removable-characters) |
+| [2325-decode-the-message](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2325-decode-the-message) |
 | [2418-sort-the-people](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2418-sort-the-people) |
 ## Counting
 |  |
