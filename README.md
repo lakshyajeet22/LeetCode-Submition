@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1684-count-the-number-of-consistent-strings](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1898-maximum-number-of-removable-characters](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1898-maximum-number-of-removable-characters) |
+| [2000-reverse-prefix-of-word](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2000-reverse-prefix-of-word) |
 | [2325-decode-the-message](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2325-decode-the-message) |
 | [2418-sort-the-people](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2418-sort-the-people) |
 ## Counting
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1089-duplicate-zeros) |
 | [1898-maximum-number-of-removable-characters](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/1898-maximum-number-of-removable-characters) |
+| [2000-reverse-prefix-of-word](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2000-reverse-prefix-of-word) |
 ## Greedy
 |  |
 | ------- |
@@ -582,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/0901-online-stock-span) |
+| [2000-reverse-prefix-of-word](https://github.com/lakshyajeet22/LeetCode-Submition/tree/master/2000-reverse-prefix-of-word) |
 ## Monotonic Stack
 |  |
 | ------- |
